@@ -1,7 +1,7 @@
 <div align="center">
 
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0078d4&height=200&section=header&text=Muhammed%20Muffasil&fontSize=44&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=SOC%20Analyst%20L2%20%7C%20AI%20%26%20Automation%20%7C%20IT%20%26%20Cloud%20Infrastructure&descAlignY=62&descSize=16" width="100%" alt="Muhammed Muffasil Banner" />
+<!-- Hero Banner (self-hosted SVG for 100% reliability) -->
+<img src="./assets/banner.svg" width="100%" alt="Muhammed Muffasil - SOC Analyst L2, AI & Automation, IT & Cloud Infrastructure" />
 
 <!-- Dynamic Typing Header -->
 <a href="https://github.com/Im044">
