@@ -69,6 +69,7 @@ I'm **Muhammed Muffasil** (`@Im044`), based in **Hyderabad, India** — working 
 
 <div align="center">
 
+[![ppsspp-uhd-launcher](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=ppsspp-uhd-launcher&theme=tokyonight)](https://github.com/Im044/ppsspp-uhd-launcher)
 [![soc-alert-triage-agent](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=soc-alert-triage-agent&theme=tokyonight)](https://github.com/Im044/soc-alert-triage-agent)
 [![ts-ai-agent-starter](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=ts-ai-agent-starter&theme=tokyonight)](https://github.com/Im044/ts-ai-agent-starter)
 [![py-self-learning-agent](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=py-self-learning-agent&theme=tokyonight)](https://github.com/Im044/py-self-learning-agent)
@@ -76,7 +77,6 @@ I'm **Muhammed Muffasil** (`@Im044`), based in **Hyderabad, India** — working 
 [![intelligent-log-analyzer](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=intelligent-log-analyzer&theme=tokyonight)](https://github.com/Im044/intelligent-log-analyzer)
 [![server-hardening-security](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=server-hardening-security&theme=tokyonight)](https://github.com/Im044/server-hardening-security)
 
-[![enterprise-monitoring-logging](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=enterprise-monitoring-logging&theme=tokyonight)](https://github.com/Im044/enterprise-monitoring-logging)
 
 </div>
 
