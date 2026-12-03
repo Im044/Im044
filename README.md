@@ -90,6 +90,9 @@ Currently deepening expertise in **Intelligent Automation and AI-Driven Infrastr
 
 ## 🌟 Featured Projects
 
+### [ts-ai-agent-starter](https://github.com/Im044/ts-ai-agent-starter)
+Lightweight, production-ready TypeScript AI agent & tool-calling starter with offline mock mode, unit tests, Docker, and GitHub Actions CI.
+
 ### [im04-project](https://github.com/Im044/im04-prjoect-)
 My flagship project showcasing IT infrastructure automation and server management solutions.
 
@@ -138,6 +141,7 @@ Your support helps me continue developing and maintaining these projects. Thank 
 
 <div align="center">
 
+[![ts-ai-agent-starter](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=ts-ai-agent-starter&theme=tokyonight&theme=tokyo-night)](https://github.com/Im044/ts-ai-agent-starter)
 [![AI Agents Docker Automation](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=ai-agents-docker-automation&theme=tokyonight&theme=tokyo-night)](https://github.com/Im044/ai-agents-docker-automation)
 [![AI Agent Framework](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=ai-agent-framework&theme=tokyonight&theme=tokyo-night)](https://github.com/Im044/ai-agent-framework)
 [![Enterprise Monitoring Logging](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=enterprise-monitoring-logging&theme=tokyonight&theme=tokyo-night)](https://github.com/Im044/enterprise-monitoring-logging)
