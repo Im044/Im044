@@ -1,6 +1,7 @@
 <div align="center">
 
-
+<!-- Hero Banner (self-hosted SVG for 100% reliability) -->
+<img src="./assets/banner.svg" width="100%" alt="Muhammed Muffasil - SOC Analyst L2, AI & Automation, IT & Cloud Infrastructure" />
 
 <!-- Dynamic Typing Header -->
 <a href="https://github.com/Im044">
