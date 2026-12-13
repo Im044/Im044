@@ -69,12 +69,12 @@ I'm **Muhammed Muffasil** (`@Im044`), based in **Hyderabad, India** — working 
 
 <div align="center">
 
+[![sentinel-ledger](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=sentinel-ledger&theme=tokyonight)](https://github.com/Im044/sentinel-ledger)
 [![binary-behavior-inspector](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=binary-behavior-inspector&theme=tokyonight)](https://github.com/Im044/binary-behavior-inspector)
 [![Aries](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=Aries&theme=tokyonight)](https://github.com/Im044/Aries)
 [![ppsspp-uhd-launcher](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=ppsspp-uhd-launcher&theme=tokyonight)](https://github.com/Im044/ppsspp-uhd-launcher)
 [![soc-alert-triage-agent](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=soc-alert-triage-agent&theme=tokyonight)](https://github.com/Im044/soc-alert-triage-agent)
 [![ts-ai-agent-starter](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=ts-ai-agent-starter&theme=tokyonight)](https://github.com/Im044/ts-ai-agent-starter)
-[![py-self-learning-agent](https://github-readme-stats.shion.dev/api/pin/?username=Im044&repo=py-self-learning-agent&theme=tokyonight)](https://github.com/Im044/py-self-learning-agent)
 
 
 
